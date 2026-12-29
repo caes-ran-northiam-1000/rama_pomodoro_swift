@@ -1,0 +1,8 @@
+.build/
+build/
+.DS_Store
+
+# Added during Git initialization
+/.DS_Store
+/.build/
+/build/
